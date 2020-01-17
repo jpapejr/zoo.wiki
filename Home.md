@@ -8,3 +8,4 @@ Welcome to the zoo wiki!
 * North/South traffic into/out of the mesh will be via a LoadBalanced IngressGateway
 * Kiali will be used for obervability / ad-hoc mesh updates (e.g. changing traffic weighting/routing rules)
 
+The rest of the pages in this wiki denote the residents of the zoo (the constituent mesh participants)
