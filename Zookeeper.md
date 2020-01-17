@@ -15,3 +15,5 @@ Rust / Rocket
 ```
 n/a
 ```
+
+> Repository: https://github.com/jpapejr/zoo-zookeeper
