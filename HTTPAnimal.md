@@ -15,4 +15,4 @@ Python
 n/a
 ```
 
-> Repository: https://github.com/jpapejr/zoo-zookeeper
+> Repository: https://github.com/jpapejr/zoo-HttpAnimal
