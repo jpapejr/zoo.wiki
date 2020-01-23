@@ -1,14 +1,13 @@
-# Zookeeper
-
 ## Purpose
 ```
-* Endpoints for CRUD ops on zoo residents
-
+* HTTP-based endpoints for:
+  * /exhibit - the visual representation that shows up in the Exhibit app
+  * /action  - a list of responses specific to the animal represented
 ```
 
 ## Language/Runtime 
 ```
-Node.js Express
+Python
 ```
 
 ## Notes 
