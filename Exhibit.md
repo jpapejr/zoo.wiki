@@ -5,7 +5,7 @@
 
 ## Language/Runtime 
 ```
-Dart/Flutter
+Dart
 ```
 
 ## Notes 
