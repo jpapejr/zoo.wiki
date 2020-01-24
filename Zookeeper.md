@@ -1,7 +1,7 @@
 ## Purpose
 ```
 * Endpoints for CRUD ops on zoo residents
-
+* Act as an Admission Controller for zoo animals
 ```
 
 ## Language/Runtime 
